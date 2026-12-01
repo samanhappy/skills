@@ -1,0 +1,23 @@
+README.md
+  s_711cd9967111c4::t_ca39e62a2b79fd 14,56
+skills/engineering/README.md
+  s_711cd9967111c4::t_cfbacafba8b781 6
+skills/engineering/continuous-review/SKILL.md
+  s_711cd9967111c4::t_5aba2c054d6784 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ef34fb0c6af69ef933d0e539f32fdbf9573f452b",
+  "prompts": {},
+  "sessions": {
+    "s_711cd9967111c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22fdb-b765-7dd0-893d-10dab6525b61",
+        "model": "unknown"
+      },
+      "human_author": "samanhappy <samanhappy@gmail.com>"
+    }
+  }
+}
