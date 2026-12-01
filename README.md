@@ -11,6 +11,7 @@ This repository is where I collect the skills I actually want my coding agents t
 Current skills:
 
 - **[ship](./skills/engineering/ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review.
+- **[continuous-review](./skills/engineering/continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a Red → Green → Refactor loop and visual proof.
 - **[optimize-prompt](./skills/engineering/optimize-prompt/SKILL.md)** — Diagnose and optimize agent prompts via decision-chain analysis and invariant fixes.
 - **[clip-subtitle-video](./skills/media/clip-subtitle-video/SKILL.md)** — Clip videos and burn bilingual subtitles into MP4 deliverables.
@@ -52,6 +53,7 @@ That philosophy matches how I work elsewhere too:
 ### Engineering
 
 - **[ship](./skills/engineering/ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review.
+- **[continuous-review](./skills/engineering/continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a red-green-refactor loop and visual proof.
 - **[optimize-prompt](./skills/engineering/optimize-prompt/SKILL.md)** — Diagnose and optimize agent prompts via decision-chain analysis and invariant fixes.
 
