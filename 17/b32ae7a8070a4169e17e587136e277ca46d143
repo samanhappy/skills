@@ -1,0 +1,19 @@
+skills/engineering/continuous-review/SKILL.md
+  s_711cd9967111c4::t_eb7d5d2afb87d6 18-25,29,31,35-37,39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "17b32ae7a8070a4169e17e587136e277ca46d143",
+  "prompts": {},
+  "sessions": {
+    "s_711cd9967111c4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22fdb-b765-7dd0-893d-10dab6525b61",
+        "model": "unknown"
+      },
+      "human_author": "samanhappy <samanhappy@gmail.com>"
+    }
+  }
+}
