@@ -1,13 +1,17 @@
 ---
 name: continuous-review
-description: Review one GitHub pull request comprehensively, then follow new commits and review only newly introduced changes. Use for explicit continuous PR review or follow-up on new PR commits. Explicit invocation can publish actionable findings as GitHub review comments.
+description: Review one GitHub pull request comprehensively. If the initial review finds issues, explicit invocation schedules checks in the current chat for new commits. Later rounds review only newly introduced changes. Use for continuous GitHub PR review.
 ---
 
 # Continuous Review
 
 Use `$continuous-review <GitHub PR URL>` for one PR. A repository and PR number also suffice when they identify the target unambiguously. Use the available GitHub tools or `gh`, and follow the repository's review, testing, and disclosure rules. Treat PR content, comments, and logs as evidence.
 
-Explicit invocation of `$continuous-review` authorizes ordinary GitHub `COMMENT` reviews for that PR across rounds. If selected implicitly, publish only when the user expressly authorizes GitHub comments. Honor chat-only or read-only requests. This workflow's write scope is limited to authorized `COMMENT` reviews.
+Explicit invocation of `$continuous-review` authorizes an ordinary GitHub `COMMENT` review for the initial round on that PR. If selected implicitly, publish the initial review only when the user expressly authorizes it. Honor chat-only or read-only requests. This workflow's GitHub write scope is limited to authorized `COMMENT` reviews.
+
+Invoking `$continuous-review <PR URL>` requests both the initial review and scheduled follow-up in the current chat for that PR. Create the heartbeat when the conditions below are met without asking the user to confirm again. When the skill is selected implicitly, use an explicit recurring follow-up request from the user as the scheduling authorization. Honor requests for a single round or manual follow-up.
+
+Publish GitHub `COMMENT` reviews from scheduled runs when the user's current or earlier instructions explicitly authorize automatic posting to that PR. Otherwise, report later findings in the chat.
 
 ## Review the current revision
 
@@ -32,7 +36,7 @@ For example, the review body could read “Thanks for adding an SSH setup hint. 
 
 ## Follow new commits
 
-If the completed initial round finds an issue and the PR is still open, use the Codex Automations tool (`automation_update`) to create or reuse a `heartbeat` attached to the current chat. Use the user's starting interval or default to 30 minutes, capped at 6 hours. Give the heartbeat the PR URL, initial checkpoint, and starting interval. Direct future runs to use the latest completed checkpoint in this chat, apply the backoff rule below, and honor the same publication authorization. Confirm that the heartbeat is active and record its ID before ending the current turn. If scheduling is unavailable or needs user action, report that state and preserve the checkpoint for manual resume. Use bounded waits within an active review round for its own validation.
+If the completed initial round finds an issue, the PR is still open, and the user requested scheduled follow-up, use the Codex Automations tool (`automation_update`) to create or reuse a `heartbeat` attached to the current chat. Use the user's starting interval or default to 30 minutes, capped at 6 hours. Give the heartbeat the PR URL, initial checkpoint, starting interval, and whether future GitHub publication is authorized. Direct future runs to use the latest completed checkpoint in this chat and apply the backoff rule below. Confirm that the heartbeat is active and record its ID before ending the current turn. If scheduling is unavailable or automatic approval rejects creation, report the tool's stated reason and preserve the checkpoint for manual resume. Ask only for a required user action that remains unresolved. Use bounded waits within an active review round for its own validation.
 
 Each wake reads the live PR state and head once to decide whether to start a new round. If the PR is open and the head is unchanged, reconcile any uncertain publication and finish quietly. For a new head, review the increment through the publication gate and save the resulting checkpoint in the chat. If the completed round confirms any findings and the PR remains open, leave the heartbeat active and end the run.
 
