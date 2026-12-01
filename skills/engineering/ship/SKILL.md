@@ -1,6 +1,6 @@
 ---
 name: ship
-description: Triage one GitHub issue or reported problem, clarify material uncertainty with evidence and a recommendation for each question, and carry a confirmed fix through a PR, CI, and review. Use when asked to ship a specific fix or follow up on a specific PR. Repository-wide sweeps belong to github-maintainer.
+description: Triage one GitHub issue or reported problem, clarify material uncertainty with evidence and a recommendation for each question, and carry a confirmed fix through a PR, CI, and review. Use when asked to ship a specific fix or follow up on a specific PR. For repository-wide sweeps, follow the target repository's coordination workflow if it defines one.
 ---
 
 # Ship

@@ -6,12 +6,11 @@ Personal agent skills I use to build real software with discipline, feedback loo
 
 I’m [Saman](https://github.com/samanhappy) — a software engineer based in Nanjing, China, with 15+ years of experience building backend systems, AI infrastructure, and developer tools. I build in public at [samanhappy.com](https://samanhappy.com/) and care a lot about craftsmanship over cargo-cult speed.
 
-This repository is where I collect the skills I actually want my coding agents to use. The goal is simple: keep them practical, composable, and grounded in real engineering work.
+This repository is where I collect the skills I actually want my coding agents to use. They are designed to work across projects and follow each project's local conventions.
 
 Current skills:
 
 - **[ship](./skills/engineering/ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review.
-- **[github-maintainer](./skills/engineering/github-maintainer/SKILL.md)** — Advance GitHub issues, PRs, security, and quality asynchronously with gh, subagents, and maintainer approval gates.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a Red → Green → Refactor loop and visual proof.
 - **[optimize-prompt](./skills/engineering/optimize-prompt/SKILL.md)** — Diagnose and optimize agent prompts via decision-chain analysis and invariant fixes.
 - **[clip-subtitle-video](./skills/media/clip-subtitle-video/SKILL.md)** — Clip videos and burn bilingual subtitles into MP4 deliverables.
@@ -53,7 +52,6 @@ That philosophy matches how I work elsewhere too:
 ### Engineering
 
 - **[ship](./skills/engineering/ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review.
-- **[github-maintainer](./skills/engineering/github-maintainer/SKILL.md)** — Advance GitHub issues, PRs, security, and quality asynchronously with gh, subagents, and maintainer approval gates.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a red-green-refactor loop and visual proof.
 - **[optimize-prompt](./skills/engineering/optimize-prompt/SKILL.md)** — Diagnose and optimize agent prompts via decision-chain analysis and invariant fixes.
 
