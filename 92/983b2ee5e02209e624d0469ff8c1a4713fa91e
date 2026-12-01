@@ -1,0 +1,23 @@
+README.md
+  s_f06a6c79e4e3b8::t_01fca797c19176 13,55
+skills/engineering/README.md
+  s_f06a6c79e4e3b8::t_0ea68f5cdb5d50 5
+skills/engineering/ship/SKILL.md
+  s_f06a6c79e4e3b8::t_7f904bc91f81a2 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "92983b2ee5e02209e624d0469ff8c1a4713fa91e",
+  "prompts": {},
+  "sessions": {
+    "s_f06a6c79e4e3b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ee9-5142-7181-bb72-6361f36840d7",
+        "model": "unknown"
+      },
+      "human_author": "samanhappy <samanhappy@gmail.com>"
+    }
+  }
+}
