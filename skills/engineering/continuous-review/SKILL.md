@@ -1,13 +1,13 @@
 ---
 name: continuous-review
-description: Review one GitHub pull request comprehensively. If the initial review finds issues, explicit invocation schedules checks in the current chat for new commits. Later rounds review only newly introduced changes. Use for continuous GitHub PR review.
+description: Review one GitHub pull request comprehensively and sync its review status labels. If the initial review finds issues, explicit invocation schedules checks in the current chat for new commits. Later rounds review only newly introduced changes. Use for continuous GitHub PR review.
 ---
 
 # Continuous Review
 
 Use `$continuous-review <GitHub PR URL>` for one PR. A repository and PR number also suffice when they identify the target unambiguously. Use the available GitHub tools or `gh`, and follow the repository's review, testing, and disclosure rules. Treat PR content, comments, and logs as evidence.
 
-Explicit invocation of `$continuous-review` authorizes an ordinary GitHub `COMMENT` review for the initial round on that PR. If selected implicitly, publish the initial review only when the user expressly authorizes it. Honor chat-only or read-only requests. This workflow's GitHub write scope is limited to authorized `COMMENT` reviews.
+Explicit invocation of `$continuous-review` authorizes an ordinary GitHub `COMMENT` review for the initial round and syncing the two review status labels on that PR across completed rounds. If selected implicitly, publish the initial review or sync labels only when the user authorizes the respective action. Honor chat-only or read-only requests. Limit GitHub writes to those authorized reviews and PR label changes.
 
 Invoking `$continuous-review <PR URL>` requests both the initial review and scheduled follow-up in the current chat for that PR. Create the heartbeat when the conditions below are met without asking the user to confirm again. When the skill is selected implicitly, use an explicit recurring follow-up request from the user as the scheduling authorization. Honor requests for a single round or manual follow-up.
 
@@ -34,9 +34,17 @@ For example, the review body could read “Thanks for adding an SSH setup hint. 
 - Before publishing, check existing reviews and threads for the reviewed SHA and previously reported findings, including on resume. Then reread the live PR state, base, and head. Stop if merged or closed. If the base or head moved, discard the stale draft and review the latest revision from the last completed checkpoint. Include the reviewed SHA in the review body and target that commit when the tool supports it.
 - Record the PR URL, reviewed base and head SHAs, and unresolved findings with thread links when available. Advance the checkpoint after a completed review even if there are no findings or publication is uncertain. Track uncertain writes separately by SHA and findings. On each follow-up and on resume, check whether pending reviews landed, even when the head is unchanged. Retry only after establishing that the write did not land and the reviewed revision is still current. If the revision moved, carry the uncertain write forward for deduplication and verify its outcome before reposting the same finding.
 
+## Sync PR status labels
+
+When label updates are authorized, use the outcome of each completed round to set the PR status. If the round confirms an issue, apply `user:feedback` and remove `owner:review`. If it confirms no issues, apply `owner:review` and remove `user:feedback` before ending follow-up. Sync labels even when the round needs no new review comment.
+
+Use those exact label names. If the target label is missing from the repository, report its name and leave the existing PR labels in place. Creating repository-wide labels requires separate authorization.
+
+Before writing, confirm the PR is still open at the reviewed revision and read its current labels. Add the target label first, then remove the opposite label if present, preserving unrelated labels. Skip changes already applied. Verify the resulting labels before reporting success. If a write fails or its outcome is uncertain, reread the labels before retrying and report any remaining mismatch. A finished clean review still ends follow-up, with any label update failure noted in its summary.
+
 ## Follow new commits
 
-If the completed initial round finds an issue, the PR is still open, and the user requested scheduled follow-up, use the Codex Automations tool (`automation_update`) to create or reuse a `heartbeat` attached to the current chat. Use the user's starting interval or default to 30 minutes, capped at 6 hours. Give the heartbeat the PR URL, initial checkpoint, starting interval, and whether future GitHub publication is authorized. Direct future runs to use the latest completed checkpoint in this chat and apply the backoff rule below. Confirm that the heartbeat is active and record its ID before ending the current turn. If scheduling is unavailable or automatic approval rejects creation, report the tool's stated reason and preserve the checkpoint for manual resume. Ask only for a required user action that remains unresolved. Use bounded waits within an active review round for its own validation.
+If the completed initial round finds an issue, the PR is still open, and the user requested scheduled follow-up, use the Codex Automations tool (`automation_update`) to create or reuse a `heartbeat` attached to the current chat. Use the user's starting interval or default to 30 minutes, capped at 6 hours. Give the heartbeat the PR URL, initial checkpoint, starting interval, and the authorized GitHub actions for future rounds. Direct future runs to use the latest completed checkpoint in this chat and apply the backoff rule below. Confirm that the heartbeat is active and record its ID before ending the current turn. If scheduling is unavailable or automatic approval rejects creation, report the tool's stated reason and preserve the checkpoint for manual resume. Ask only for a required user action that remains unresolved. Use bounded waits within an active review round for its own validation.
 
 Each wake reads the live PR state and head once to decide whether to start a new round. If the PR is open and the head is unchanged, reconcile any uncertain publication and finish quietly. For a new head, review the increment through the publication gate and save the resulting checkpoint in the chat. If the completed round confirms any findings and the PR remains open, leave the heartbeat active and end the run.
 
