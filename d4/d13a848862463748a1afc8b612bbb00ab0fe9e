@@ -1,0 +1,19 @@
+skills/engineering/ship/SKILL.md
+  s_c9a6679642915f::t_001d15211a025f 41-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d4d13a848862463748a1afc8b612bbb00ab0fe9e",
+  "prompts": {},
+  "sessions": {
+    "s_c9a6679642915f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24ad1-fa36-7842-a3d9-9b446d39aa47",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "samanhappy <samanhappy@gmail.com>"
+    }
+  }
+}
