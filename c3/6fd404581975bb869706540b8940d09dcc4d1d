@@ -1,0 +1,21 @@
+skills/engineering/ship/SKILL.md
+  s_bea35ae4ca6e65::t_9993587253fd8a 31
+skills/engineering/learn-through-coding/SKILL.md
+  s_bea35ae4ca6e65::t_9993587253fd8a 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c36fd404581975bb869706540b8940d09dcc4d1d",
+  "prompts": {},
+  "sessions": {
+    "s_bea35ae4ca6e65": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2496b-703b-7c43-8e24-283ed7c4259c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "samanhappy <samanhappy@gmail.com>"
+    }
+  }
+}
