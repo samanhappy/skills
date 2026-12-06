@@ -1,6 +1,6 @@
 ---
 name: ship
-description: Triage one GitHub issue or reported problem, clarify material uncertainty with evidence and a recommendation for each question, and carry a confirmed fix through a PR, CI, and review. Use when asked to ship a specific fix or follow up on a specific PR. For repository-wide sweeps, follow the target repository's coordination workflow if it defines one.
+description: Triage one GitHub issue or reported problem, involve the user in material decisions with evidence and recommendations, and carry a confirmed fix through a PR, CI, and review. Use when asked to ship a specific fix or follow up on a specific PR. For repository-wide sweeps, follow the target repository's coordination workflow if it defines one.
 ---
 
 # Ship
@@ -15,6 +15,8 @@ An explicit ship request covers in-scope fixes, validation, ordinary commits and
 
 Read the item and relevant discussion, code, tests, and linked or duplicate fixes. Identify the expected behavior and what a successful fix would demonstrate. For a report with several findings, make the decision for each one.
 
+Build the user's engineering judgment as part of shipping. At a material decision, make the assumption behind your recommendation explicit and use a focused follow-up question when it would help the user evaluate the tradeoff. Apply this in triage and when CI or review reopens a decision. Scale the discussion to the consequences and the user's interest.
+
 - **Confirmed:** Existing behavior, an accepted requirement, or repository evidence establishes the expected outcome. A reproduction, failing test, log, or code path supports a focused and verifiable change. Proceed directly when delivery is authorized. Choose routine, reversible implementation details using repository conventions.
 - **Missing evidence:** Ask for the smallest piece of evidence that would distinguish the plausible causes. Explain what is known, which decision depends on the answer, and what evidence you recommend collecting. Keep the affected work read-only.
 - **Undecided behavior:** When plausible answers would change acceptance criteria, compatibility, or material scope, ask the person who can decide. For each question, give the evidence, meaningful options and their consequences, and your recommendation with its rationale. Consolidate questions after investigation. Proceed with a confirmed part only if it can be delivered independently of the answer.
@@ -25,6 +27,8 @@ Read the item and relevant discussion, code, tests, and linked or duplicate fixe
 Use a dedicated task branch or a suitable existing authorized PR branch. Isolate the work when the checkout has unrelated changes. Check write access before updating an existing PR branch and preserve other contributors' work.
 
 Make the smallest change that satisfies the confirmed behavior. Use `verified-dev` when available for applicable implementation and verification after the decision above. Run focused regression coverage or an appropriate check for the change, then the applicable repository checks. Review the diff and record what actually ran and any validation limits. Commit, push, and open or update the PR with the issue link, behavior change, and validation evidence. Confirm the published PR and head SHA.
+
+When a boundary behavior is easy to misread, offer the user a chance to predict one concrete outcome before sharing the test, trace, or observation. Use any difference to identify the assumption that needs updating. Continue delivery while the optional exercise is unanswered. In unattended runs, record evidence and recommendations for decisions that require the user.
 
 ## Follow CI and review
 
@@ -50,3 +54,5 @@ Delegate the review to one read-only reviewer subagent for this PR. Use `spawn_a
 Before handing off as ready for maintainer review, confirm the live PR is still open at the fully reviewed base and head, that review has no remaining blockers, the current head passes required checks, expected automated review has finished, the PR is free of merge conflicts, and confirmed in-scope feedback is handled. Apply any additional repository delivery requirements. Report pending required human approval as waiting for review. Identify fixes already pushed whose threads still await verification or closure, and name the GitHub reviewer as the next owner. When pending checks, authorization, a decision, or another blocker prevents handoff, record the PR link, current base and head SHAs, outstanding item, next owner, and resume condition. Resume later from the PR's live state.
 
 For each issue finding, CI failure, review item, or decision, report the judgment, supporting evidence and impact, recommendation or action taken, and verification result or question. Keep the final handoff focused on changes, checks and risks, including any pending maintainer decisions.
+
+If the work yielded a reusable insight, include one sentence in the handoff about what to check next time and which evidence supports that judgment.

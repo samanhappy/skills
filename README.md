@@ -13,6 +13,7 @@ Current skills:
 - **[ship](./skills/engineering/ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review.
 - **[continuous-review](./skills/engineering/continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a Red → Green → Refactor loop and visual proof.
+- **[learn-through-coding](./skills/engineering/learn-through-coding/SKILL.md)** — Build engineering judgment through key decisions, predictions, and verification during coding work.
 - **[optimize-prompt](./skills/engineering/optimize-prompt/SKILL.md)** — Diagnose and optimize agent prompts via decision-chain analysis and invariant fixes.
 - **[explain-diff-html](./skills/engineering/explain-diff-html/SKILL.md)** — Create an interactive HTML walkthrough of a code change with diagrams and a quiz. [Source: Geoffrey Litt](https://gist.github.com/geoffreylitt/a29df1b5f9865506e8952488eac3d524).
 - **[clip-subtitle-video](./skills/media/clip-subtitle-video/SKILL.md)** — Clip videos and burn bilingual subtitles into MP4 deliverables.
@@ -56,6 +57,7 @@ That philosophy matches how I work elsewhere too:
 - **[ship](./skills/engineering/ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review.
 - **[continuous-review](./skills/engineering/continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a red-green-refactor loop and visual proof.
+- **[learn-through-coding](./skills/engineering/learn-through-coding/SKILL.md)** — Build engineering judgment through key decisions, predictions, and verification during coding work.
 - **[optimize-prompt](./skills/engineering/optimize-prompt/SKILL.md)** — Diagnose and optimize agent prompts via decision-chain analysis and invariant fixes.
 - **[explain-diff-html](./skills/engineering/explain-diff-html/SKILL.md)** — Create an interactive HTML walkthrough of a code change with diagrams and a quiz. [Source: Geoffrey Litt](https://gist.github.com/geoffreylitt/a29df1b5f9865506e8952488eac3d524).
 

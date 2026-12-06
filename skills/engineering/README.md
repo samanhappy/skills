@@ -5,5 +5,6 @@ Skills I use for code work.
 - **[ship](./ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review. Use `$ship <issue URL, problem description, or PR URL>` in Codex.
 - **[continuous-review](./continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive. Use `$continuous-review <PR URL>` in Codex.
 - **[verified-dev](./verified-dev/SKILL.md)** — Disciplined, verification-driven development with Red → Green → Refactor and visual proof. Use it for bug fixes, features, regression tests, and safe refactors.
+- **[learn-through-coding](./learn-through-coding/SKILL.md)** — Build engineering judgment through key decisions, predictions, and verification during coding work. Use `$learn-through-coding` in Codex.
 - **[optimize-prompt](./optimize-prompt/SKILL.md)** — Diagnose and optimize agent prompts via decision-chain analysis and invariant fixes.
 - **[explain-diff-html](./explain-diff-html/SKILL.md)** — Create an interactive HTML walkthrough of a code change with diagrams and a quiz. [Source: Geoffrey Litt](https://gist.github.com/geoffreylitt/a29df1b5f9865506e8952488eac3d524).
