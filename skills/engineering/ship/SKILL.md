@@ -38,7 +38,13 @@ For a new or resumed PR, read its latest remote base and head SHAs, diff, merge 
 
 ### Review before pushing
 
-Use one read-only reviewer at a time. Prefer a resumable subagent. If subagents cannot resume, prefer a dedicated chat session that can access the local checkout and unpublished commits and work within the same read-only scope. For example, in Qoder, create the reviewer chat in the first round, keep its session ID, and use that ID to send follow-ups and read results. If no resumable option is usable, start a fresh read-only subagent for each review request. If delegation is unavailable, perform the same review in the main agent and disclose the fallback.
+Use one read-only reviewer at a time. Prefer a resumable subagent, then a dedicated chat session that can access the local checkout and unpublished commits and work within the same read-only scope. If no resumable option is usable, start a fresh read-only subagent for each review request. If delegation is unavailable, perform the same review in the main agent and disclose the fallback.
+
+In Qoder, use the dedicated chat session from the first review round when the session tools are available and meet the checkout access and read-only requirements above:
+
+1. Call `mcp__builtin__create_chat_session` once for the reviewer and save the returned session ID in the main agent's checkpoint. Give the session the first review task, using `mcp__builtin__send_message_to_chat_session` if creation does not accept an initial task.
+2. Call `read_chat_session` with that ID to retrieve the review result.
+3. For each later round or same-round follow-up, send the updated task with `mcp__builtin__send_message_to_chat_session` using the saved ID, then read the result with `read_chat_session` using the same ID. Create a replacement only if the saved session cannot continue, and pass it the checkpoint.
 
 The main agent owns the review checkpoint, edits, pushes, GitHub writes, and delivery decisions. Give the reviewer the acceptance criteria, review rules, local checkout path, target base and candidate head SHAs, and relevant prior findings and verification. The reviewer reads the local Git diff so unpublished commits are visible. For an existing PR with no local changes, review its live revision. If the reviewer cannot resume, hand the replacement the checkpoint, including prior finding dispositions and rounds used. Verify that the returned review covers the requested base and head before advancing the checkpoint. Replacing the reviewer or following up on the same candidate within an open round does not start a new round.
 
