@@ -28,7 +28,7 @@ Use a dedicated task branch or a suitable existing authorized PR branch. Isolate
 
 Make the smallest change that satisfies the confirmed behavior. Use `verified-dev` when available for applicable implementation and verification after the decision above. Run focused regression coverage or an appropriate check for the change, then the applicable repository checks. Review the diff and record what actually ran and any validation limits. Commit, push, and open or update the PR with the issue link, behavior change, and validation evidence. Confirm the published PR and head SHA.
 
-When a boundary behavior is easy to misread, offer the user a chance to predict one concrete outcome before sharing the test, trace, or observation. Use any difference to identify the assumption that needs updating. Continue delivery while the optional exercise is unanswered. In unattended runs, record evidence and recommendations for decisions that require the user.
+When a boundary behavior is easy to misread, briefly explain the relevant actors, prior behavior, and why it matters. If the user lacks context, start with one multiple-choice question about the basic flow and calibrate from their answer before introducing implementation details. Offer the user a chance to predict one concrete outcome before sharing the test, trace, or observation. Use any difference to identify the assumption that needs updating. Continue delivery while the optional exercise is unanswered. In unattended runs, record evidence and recommendations for decisions that require the user.
 
 ## Follow CI and review
 
