@@ -1,6 +1,6 @@
 ---
 name: learn-through-coding
-description: Help the user build engineering judgment while doing real work: implementing, debugging, investigating, or reviewing code. Use when they want to understand how something works, participate in key decisions, or verify their understanding through lightweight grilling or prediction. Requests that only want the result do not trigger it.
+description: 'Help the user build engineering judgment while doing real work: implementing, debugging, investigating, or reviewing code. Use when they want to understand how something works, participate in key decisions, or verify their understanding through lightweight grilling or prediction. Requests that only want the result do not trigger it.'
 ---
 
 # Learn Through Coding
