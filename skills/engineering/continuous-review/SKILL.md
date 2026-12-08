@@ -11,6 +11,11 @@ Explicit invocation of `$continuous-review` authorizes ordinary GitHub `COMMENT`
 
 Invoking `$continuous-review <PR URL>` requests both the initial review and scheduled follow-up in the current chat for that PR. Create the heartbeat when the conditions below are met without asking the user to confirm again. Honor requests for a single round or manual follow-up.
 
+## Output style
+
+- Chat updates and reports: use Chinese by default. Keep them concise and emphasize key points: lead with findings, decisions, and blockers, and state what was verified and what remains uncertain. Skip routine narration.
+- Published GitHub reviews and inline comments: match the language of the PR discussion.
+
 ## Review the current revision
 
 1. Confirm the PR identity and read its live state, base, head SHA, and existing review threads. Stop if merged or closed. Pin the round to the observed base and head. Use check results tied to the reviewed head and distinguish pending, unavailable, and passing checks. Report what was verified and any material limits. Inspect untrusted fork code statically unless an authorized, isolated execution environment is available.
@@ -21,7 +26,7 @@ Invoking `$continuous-review <PR URL>` requests both the initial review and sche
 
 ## Write for the contributor
 
-- Open the review body with a brief, genuine acknowledgment of a specific contribution or follow-up. Tell the author what the review found in plain language, then put the reviewed SHA on the last line. When all findings are inline, a short note on their shared outcome is enough. Match the language of the PR discussion.
+- Open the review body with a brief, genuine acknowledgment of a specific contribution or follow-up. Tell the author what the review found in plain language, then put the reviewed SHA on the last line. When all findings are inline, a short note on their shared outcome is enough. Match the language of the PR discussion for the published review and comments.
 - In inline comments, describe what happens in the code and why it matters to users, then propose a concrete change in collaborative language. Keep severity and any blocking impact explicit. A question such as “Could we use the documented command here?” can invite a fix without casting doubt on a confirmed issue. Direct feedback at the behavior and save acknowledgments for places where they feel natural.
 
 For example, the review body could read “Thanks for adding an SSH setup hint. I left one note to help make sure the example works when someone copies it.” Follow with the reviewed SHA. An inline comment could read “**[P2] The `node` example can leave the SSH server offline.** When someone copies this command, `node` treats the package specifier as a script path, so the server fails to start when staging reconnects. Could we show only the documented `npx` command across all six translations?”
