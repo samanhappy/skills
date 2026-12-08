@@ -14,6 +14,7 @@ Current skills:
 - **[continuous-review](./skills/engineering/continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a Red → Green → Refactor loop and visual proof.
 - **[learn-through-coding](./skills/engineering/learn-through-coding/SKILL.md)** — Build engineering judgment through scaffolded questions, predictions, and verification while implementing, debugging, or analyzing code.
+- **[human-understanding](./skills/engineering/human-understanding/SKILL.md)** — Identify, assess, and consolidate durable human understanding in AI-assisted engineering.
 - **[optimize-prompt](./skills/engineering/optimize-prompt/SKILL.md)** — Diagnose and optimize agent prompts via decision-chain analysis and invariant fixes.
 - **[explain-diff-html](./skills/engineering/explain-diff-html/SKILL.md)** — Create an interactive HTML walkthrough of a code change with diagrams and a quiz. [Source: Geoffrey Litt](https://gist.github.com/geoffreylitt/a29df1b5f9865506e8952488eac3d524).
 - **[clip-subtitle-video](./skills/media/clip-subtitle-video/SKILL.md)** — Clip videos and burn bilingual subtitles into MP4 deliverables.
@@ -58,6 +59,7 @@ That philosophy matches how I work elsewhere too:
 - **[continuous-review](./skills/engineering/continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a red-green-refactor loop and visual proof.
 - **[learn-through-coding](./skills/engineering/learn-through-coding/SKILL.md)** — Build engineering judgment through scaffolded questions, predictions, and verification while implementing, debugging, or analyzing code.
+- **[human-understanding](./skills/engineering/human-understanding/SKILL.md)** — Identify, assess, and consolidate durable human understanding in AI-assisted engineering.
 - **[optimize-prompt](./skills/engineering/optimize-prompt/SKILL.md)** — Diagnose and optimize agent prompts via decision-chain analysis and invariant fixes.
 - **[explain-diff-html](./skills/engineering/explain-diff-html/SKILL.md)** — Create an interactive HTML walkthrough of a code change with diagrams and a quiz. [Source: Geoffrey Litt](https://gist.github.com/geoffreylitt/a29df1b5f9865506e8952488eac3d524).
 
