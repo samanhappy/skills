@@ -44,7 +44,7 @@ For a new or resumed PR, read its latest remote base and head SHAs, diff, merge 
 
 ### Review before pushing
 
-Use one read-only reviewer at a time. Prefer a resumable subagent, then a dedicated chat session that can access the local checkout and unpublished commits and work within the same read-only scope. If no resumable option is usable, start a fresh read-only subagent for each review request. If delegation is unavailable, perform the same review in the main agent and disclose the fallback.
+Use one read-only reviewer at a time. Read-only means the reviewer does not modify tracked files, commit, push, or write to GitHub; it may run existing tests and checks that leave tracked files untouched. Prefer a resumable subagent, then a dedicated chat session that can access the local checkout and unpublished commits and work within the same read-only scope. If no resumable option is usable, start a fresh read-only subagent for each review request. If delegation is unavailable, perform the same review in the main agent and disclose the fallback.
 
 In Qoder, use the dedicated chat session from the first review round when the session tools are available and meet the checkout access and read-only requirements above:
 
