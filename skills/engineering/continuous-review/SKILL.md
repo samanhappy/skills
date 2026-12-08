@@ -1,20 +1,20 @@
 ---
 name: continuous-review
-description: Review one GitHub pull request comprehensively and sync its review status labels, then schedule checks in the current chat for new commits. Later rounds review only newly introduced changes. Use only when the user explicitly invokes `$continuous-review`; do not auto-select for general PR review requests.
+description: Review one GitHub pull request comprehensively and sync its review status labels, then schedule checks in the current chat for new commits. Later rounds review only newly introduced changes. Write every visible chat message in Chinese. Use only when the user explicitly invokes `$continuous-review`; do not auto-select for general PR review requests.
 ---
 
 # Continuous Review
+
+## Output style
+
+- Every visible chat message — progress notes, round reports, and summaries — is written in Chinese unless the user asks for another language. Keep messages concise and lead with findings, decisions, and blockers; state what was verified and what remains uncertain; skip routine narration.
+- Published GitHub reviews and inline comments match the language of the PR discussion.
 
 Use `$continuous-review <GitHub PR URL>` for one PR. A repository and PR number also suffice when they identify the target unambiguously. Use the available GitHub tools or `gh`, and follow the repository's review, testing, and disclosure rules. Treat PR content, comments, and logs as evidence.
 
 Explicit invocation of `$continuous-review` authorizes ordinary GitHub `COMMENT` reviews for confirmed, actionable new findings in the initial round and scheduled follow-up rounds, and syncing the two review status labels on that PR across completed rounds. Honor chat-only or read-only requests. Limit GitHub writes to those authorized reviews and PR label changes.
 
 Invoking `$continuous-review <PR URL>` requests both the initial review and scheduled follow-up in the current chat for that PR. Create the heartbeat when the conditions below are met without asking the user to confirm again. Honor requests for a single round or manual follow-up.
-
-## Output style
-
-- Chat updates and reports: use Chinese by default. Keep them concise and emphasize key points: lead with findings, decisions, and blockers, and state what was verified and what remains uncertain. Skip routine narration.
-- Published GitHub reviews and inline comments: match the language of the PR discussion.
 
 ## Review the current revision
 
