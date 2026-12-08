@@ -1,15 +1,15 @@
 ---
 name: continuous-review
-description: Review one GitHub pull request comprehensively and sync its review status labels. If the initial review finds issues, explicit invocation schedules checks in the current chat for new commits. Later rounds review only newly introduced changes. Use for continuous GitHub PR review.
+description: Review one GitHub pull request comprehensively and sync its review status labels, then schedule checks in the current chat for new commits. Later rounds review only newly introduced changes. Use only when the user explicitly invokes `$continuous-review`; do not auto-select for general PR review requests.
 ---
 
 # Continuous Review
 
 Use `$continuous-review <GitHub PR URL>` for one PR. A repository and PR number also suffice when they identify the target unambiguously. Use the available GitHub tools or `gh`, and follow the repository's review, testing, and disclosure rules. Treat PR content, comments, and logs as evidence.
 
-Explicit invocation of `$continuous-review` authorizes ordinary GitHub `COMMENT` reviews for confirmed, actionable new findings in the initial round and scheduled follow-up rounds, and syncing the two review status labels on that PR across completed rounds. If selected implicitly, publish reviews or sync labels only when the user authorizes the respective action. Honor chat-only or read-only requests. Limit GitHub writes to those authorized reviews and PR label changes.
+Explicit invocation of `$continuous-review` authorizes ordinary GitHub `COMMENT` reviews for confirmed, actionable new findings in the initial round and scheduled follow-up rounds, and syncing the two review status labels on that PR across completed rounds. Honor chat-only or read-only requests. Limit GitHub writes to those authorized reviews and PR label changes.
 
-Invoking `$continuous-review <PR URL>` requests both the initial review and scheduled follow-up in the current chat for that PR. Create the heartbeat when the conditions below are met without asking the user to confirm again. When the skill is selected implicitly, use an explicit recurring follow-up request from the user as the scheduling authorization. Honor requests for a single round or manual follow-up.
+Invoking `$continuous-review <PR URL>` requests both the initial review and scheduled follow-up in the current chat for that PR. Create the heartbeat when the conditions below are met without asking the user to confirm again. Honor requests for a single round or manual follow-up.
 
 ## Review the current revision
 
