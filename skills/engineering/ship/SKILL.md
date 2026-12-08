@@ -1,9 +1,14 @@
 ---
 name: ship
-description: Triage one GitHub issue or reported problem, recover the real need behind it, involve the user in material decisions with evidence and recommendations, and carry a confirmed fix through a PR, CI, and review while keeping the reporter, reviewer, and community in the loop. Use when asked to ship a specific fix or follow up on a specific PR. For repository-wide sweeps, follow the target repository's coordination workflow if it defines one.
+description: Triage one GitHub issue or reported problem, recover the real need behind it, involve the user in material decisions with evidence and recommendations, and carry a confirmed fix through a PR, CI, and review while keeping the reporter, reviewer, and community in the loop. Write every visible chat message in Chinese. Use when asked to ship a specific fix or follow up on a specific PR. For repository-wide sweeps, follow the target repository's coordination workflow if it defines one.
 ---
 
 # Ship
+
+## Output style
+
+- Every visible chat message — progress notes, decisions, questions, and handoff reports — is written in Chinese unless the user asks for another language. Keep messages concise and lead with the judgment, supporting evidence, and next action; skip routine narration.
+- Published GitHub text — PR body, issue replies, and review comments — matches the language of the repository and its discussion.
 
 Use `$ship <issue URL, problem description, or PR URL>` to work a single item. Start with the current repository for a plain problem description. Use the available GitHub tools or `gh` and follow the repository's contribution, testing, and disclosure rules.
 
