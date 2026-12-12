@@ -1,0 +1,19 @@
+skills/engineering/learn-through-coding/SKILL.md
+  s_0638cf81ca0908::t_a0d32de8ebe4bc 20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8fb081f0bdd6aac8ea8b9c569ec7b0a8f362dae6",
+  "prompts": {},
+  "sessions": {
+    "s_0638cf81ca0908": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26858-e43a-7053-a3de-aff19a2ab387",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "samanhappy <samanhappy@gmail.com>"
+    }
+  }
+}
