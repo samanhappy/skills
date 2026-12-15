@@ -24,6 +24,12 @@ Invoking `$continuous-review <PR URL>` requests both the initial review and sche
 4. After a force-push or rebase, recover the increment by comparing the previous and current PR patches against their respective bases. If the available evidence cannot establish the increment reliably, report the gap, keep the last completed checkpoint, and continue checking for a revision that can be compared. Treat the blocked SHA as pending and report the same gap only once.
 5. Keep findings in a local draft until the entire round is complete. Finish the code and context review, inspect applicable CI results for the pinned head, and complete any applicable, authorized runtime checks or focused tests before finalizing the findings. While a check needed for the round is pending, keep the review unpublished and recheck the PR state and revision between waits. If the revision moves, restart from the last completed checkpoint. Record genuinely unavailable validation and its impact on the conclusions. Reconcile the draft against all available evidence before publishing.
 
+### Check multilingual documentation
+
+- In every round that touches public documentation or navigation, identify the languages maintained for the affected section from repository guidance, neighboring pages, and navigation. Respect documented exceptions and separate translation workflows.
+- For pages added, updated, renamed, or removed in scope, verify that the same PR keeps each expected language version and its navigation entries in sync. Compare instructions, examples, defaults, limits, and links for equivalent meaning. A successful docs build alone cannot establish translation coverage.
+- Report newly introduced gaps with the affected language and page or navigation path. Check unchanged counterparts at the pinned head, and leave unrelated pre-existing gaps and language-specific wording fixes out of the findings.
+
 ## Write for the contributor
 
 - Open the review body with a brief, genuine acknowledgment of a specific contribution or follow-up. Tell the author what the review found in plain language, then put the reviewed SHA on the last line. When all findings are inline, a short note on their shared outcome is enough. Match the language of the PR discussion for the published review and comments.
