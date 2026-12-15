@@ -1,0 +1,19 @@
+skills/engineering/continuous-review/SKILL.md
+  s_3bdee0b3fca676::t_07e3e5b1a3d5b4 27-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b93f079c179b87f1979f34c572b7c6089992cc0f",
+  "prompts": {},
+  "sessions": {
+    "s_3bdee0b3fca676": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272fa-a195-7543-8dc2-a3ecd6af7aaf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}
