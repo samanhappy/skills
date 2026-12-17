@@ -10,6 +10,7 @@ This repository is where I collect the skills I actually want my coding agents t
 
 Current skills:
 
+- **[my-open-work](./skills/engineering/my-open-work/SKILL.md)** — Reconcile open work across projects and agents, recover failures, verify deliveries, and surface human decisions.
 - **[ship](./skills/engineering/ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review.
 - **[continuous-review](./skills/engineering/continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a Red → Green → Refactor loop and visual proof.
@@ -55,6 +56,7 @@ That philosophy matches how I work elsewhere too:
 
 ### Engineering
 
+- **[my-open-work](./skills/engineering/my-open-work/SKILL.md)** — Reconcile open work across projects and agents, recover failures, verify deliveries, and surface human decisions.
 - **[ship](./skills/engineering/ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review.
 - **[continuous-review](./skills/engineering/continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a red-green-refactor loop and visual proof.
