@@ -1,0 +1,19 @@
+skills/engineering/continuous-review/SKILL.md
+  s_c1f02d836f5312::t_bfd4f244b71b91 27-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "310f495959ae442122df36f2feeec9d7a2bef9c3",
+  "prompts": {},
+  "sessions": {
+    "s_c1f02d836f5312": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d02-d6fe-7bb0-9a50-6bc9c13bc629",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "samanhappy <samanhappy@gmail.com>"
+    }
+  }
+}
