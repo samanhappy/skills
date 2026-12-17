@@ -12,7 +12,7 @@ description: Review one GitHub pull request comprehensively and sync its review 
 
 Use `$continuous-review <GitHub PR URL>` for one PR. A repository and PR number also suffice when they identify the target unambiguously. Use the available GitHub tools or `gh`, and follow the repository's review, testing, and disclosure rules. Treat PR content, comments, and logs as evidence.
 
-Explicit invocation of `$continuous-review` authorizes ordinary GitHub `COMMENT` reviews for confirmed, actionable new findings, resolving existing review conversations whose issues are verified as fixed, and syncing the two review status labels on that PR across completed initial and scheduled follow-up rounds. Honor chat-only or read-only requests. Limit GitHub writes to those authorized reviews, thread resolutions, and PR label changes.
+Explicit invocation of `$continuous-review` authorizes ordinary GitHub `COMMENT` reviews for confirmed, actionable new findings, resolving existing review conversations whose issues are verified as fixed, and syncing the PR status labels on that PR across completed initial and scheduled follow-up rounds. Honor chat-only or read-only requests. Limit GitHub writes to those authorized reviews, thread resolutions, and PR label changes.
 
 Invoking `$continuous-review <PR URL>` requests both the initial review and scheduled follow-up in the current chat for that PR. Create the heartbeat when the conditions below are met without asking the user to confirm again. Honor requests for a single round or manual follow-up.
 
@@ -64,11 +64,11 @@ For example, the review body could read “Thanks for adding an SSH setup hint. 
 
 ## Sync PR status labels
 
-When label updates are authorized, use the outcome of each completed round to set the PR status. If the round confirms an issue, apply `user:feedback` and remove `owner:review`. If it confirms no issues, apply `owner:review` and remove `user:feedback` before ending follow-up. Sync labels even when the round needs no new review comment.
+When label updates are authorized, use the outcome of each completed round to set the PR status. If the round confirms an issue, apply `user:feedback` and remove `owner:review`. If it confirms no issues, apply `owner:review` and remove `user:feedback` before ending follow-up. Also remove superseded workflow labels that are mutually exclusive with the new status — specifically `agent:pending` and `agent:in-progress`, plus any other workflow or next-action labels documented by the repository as mutually exclusive with the target status. Sync labels even when the round needs no new review comment.
 
 Use those exact label names. If the target label is missing from the repository, report its name and leave the existing PR labels in place. Creating repository-wide labels requires separate authorization.
 
-Before writing, confirm the PR is still open at the reviewed revision and read its current labels. Add the target label first, then remove the opposite label if present, preserving unrelated labels. Skip changes already applied. Verify the resulting labels before reporting success. If a write fails or its outcome is uncertain, reread the labels before retrying and report any remaining mismatch. A finished clean review still ends follow-up, with any label update failure noted in its summary.
+Before writing, confirm the PR is still open at the reviewed revision and read its current labels. Add the target label first, then remove the opposite label and any superseded workflow labels if present, preserving unrelated labels (such as type, area, or priority labels). Skip changes already applied. Verify the resulting labels before reporting success. If a write fails or its outcome is uncertain, reread the labels before retrying and report any remaining mismatch. A finished clean review still ends follow-up, with any label update failure noted in its summary.
 
 ## Follow new commits
 
