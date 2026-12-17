@@ -24,6 +24,12 @@ Invoking `$continuous-review <PR URL>` requests both the initial review and sche
 4. After a force-push or rebase, recover the increment by comparing the previous and current PR patches against their respective bases. If the available evidence cannot establish the increment reliably, report the gap, keep the last completed checkpoint, and continue checking for a revision that can be compared. Treat the blocked SHA as pending and report the same gap only once.
 5. Keep findings in a local draft until the entire round is complete. Finish the code and context review, inspect applicable CI results for the pinned head, and complete any applicable, authorized runtime checks or focused tests before finalizing the findings. While a check needed for the round is pending, keep the review unpublished and recheck the PR state and revision between waits. If the revision moves, restart from the last completed checkpoint. Record genuinely unavailable validation and its impact on the conclusions. Reconcile the draft against all available evidence before publishing.
 
+### Provide before-and-after screenshots for UI changes
+
+- Whenever the reviewed changes affect visible UI, include labeled **Before** (pinned base) and **After** (reviewed head) screenshots in the review report, even when there are no findings. Capture the same flow with matching data, locale, theme, and viewport. For a new screen, show the previous entry point and the new screen. For responsive changes, include desktop and mobile comparisons and any affected breakpoints.
+- Use actual rendered screens. Identify the revisions and viewport sizes, disclose mocked data or simulated states, and exclude secrets and personal data. Reuse verified screenshots that match the reviewed revisions and refresh affected pairs when the UI changes.
+- Follow the repository’s screenshot rules and existing publication permissions. Link verified PR attachments or provide the comparisons in chat when GitHub uploads are not authorized. If safe capture is unavailable, report the specific blocker and which comparisons remain unverified.
+
 ### Check multilingual documentation
 
 - In every round that touches public documentation or navigation, identify the languages maintained for the affected section from repository guidance, neighboring pages, and navigation. Respect documented exceptions and separate translation workflows.
