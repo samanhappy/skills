@@ -1,0 +1,14 @@
+skills/engineering/continuous-review/SKILL.md
+  h_18676a549cd52a 15,67,71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "14680d85c3b076d3bf44dd6182017e0821cce0a5",
+  "prompts": {},
+  "humans": {
+    "h_18676a549cd52a": {
+      "author": "samanhappy <samanhappy@gmail.com>"
+    }
+  }
+}
