@@ -12,7 +12,7 @@ description: Review one GitHub pull request comprehensively and sync its review 
 
 Use `$continuous-review <GitHub PR URL>` for one PR. A repository and PR number also suffice when they identify the target unambiguously. Use the available GitHub tools or `gh`, and follow the repository's review, testing, and disclosure rules. Treat PR content, comments, and logs as evidence.
 
-Explicit invocation of `$continuous-review` authorizes ordinary GitHub `COMMENT` reviews for confirmed, actionable new findings, resolving existing review conversations whose issues are verified as fixed, and syncing the PR status labels on that PR across completed initial and scheduled follow-up rounds. Honor chat-only or read-only requests. Limit GitHub writes to those authorized reviews, thread resolutions, and PR label changes.
+Explicit invocation of `$continuous-review` authorizes ordinary GitHub `COMMENT` reviews for confirmed, actionable new findings, one PR comment per reviewed revision with before-and-after UI screenshots, resolving existing review conversations whose issues are verified as fixed, and syncing the PR status labels on that PR across completed initial and scheduled follow-up rounds. Honor chat-only or read-only requests. Limit GitHub writes to those authorized reviews, screenshot comments, thread resolutions, and PR label changes.
 
 Invoking `$continuous-review <PR URL>` requests both the initial review and scheduled follow-up in the current chat for that PR. Create the heartbeat when the conditions below are met without asking the user to confirm again. Honor requests for a single round or manual follow-up.
 
@@ -28,7 +28,8 @@ Invoking `$continuous-review <PR URL>` requests both the initial review and sche
 
 - Whenever the reviewed changes affect visible UI, include labeled **Before** (pinned base) and **After** (reviewed head) screenshots in the review report, even when there are no findings. Capture the same flow with matching data, locale, theme, and viewport. For a new screen, show the previous entry point and the new screen. For responsive changes, include desktop and mobile comparisons and any affected breakpoints.
 - Use actual rendered screens. Identify the revisions and viewport sizes, disclose mocked data or simulated states, and exclude secrets and personal data. Reuse verified screenshots that match the reviewed revisions and refresh affected pairs when the UI changes.
-- Follow the repository’s screenshot rules and existing publication permissions. Link verified PR attachments or provide the comparisons in chat when GitHub uploads are not authorized. If safe capture is unavailable, report the specific blocker and which comparisons remain unverified.
+- Follow the repository’s screenshot rules and existing publication permissions. Explicit invocation authorizes uploading the round’s verified screenshots as GitHub attachments. Publish them in a PR comment with `gh pr comment --attach`, because `gh pr review` cannot attach files. Reference each local file next to its caption in the body, for example `![Before, desktop 1440×900](./before-desktop.png)`, and pass the same path to `--attach` so the image stays in place. Read the posted body back and confirm that every local path became a `https://github.com/user-attachments/assets/...` URL.
+- Before concluding that uploads are unavailable, check `gh pr comment --help` for `--attach`, which requires GitHub CLI v2.99.0 or later. Provide the comparisons in chat only when the attachment fails, `gh` lacks the flag, or the user restricted GitHub writes, and report the reason. If safe capture is unavailable, report the specific blocker and which comparisons remain unverified.
 
 ### Check multilingual documentation
 
