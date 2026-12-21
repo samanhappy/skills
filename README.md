@@ -13,6 +13,7 @@ Current skills:
 - **[my-open-work](./skills/engineering/my-open-work/SKILL.md)** — Reconcile open work across projects and agents, recover failures, verify deliveries, and surface human decisions.
 - **[ship](./skills/engineering/ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review.
 - **[continuous-review](./skills/engineering/continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive.
+- **[repository-review](./skills/engineering/repository-review/SKILL.md)** — Assign one subagent per unreviewed `agent:pending` PR in a fixed batch and follow each through `owner:review`.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a Red → Green → Refactor loop and visual proof.
 - **[invariant-registry](./skills/engineering/invariant-registry/SKILL.md)** — Discover, define, review, and maintain project invariants with evidence and human approval, on explicit invocation.
 - **[learn-through-coding](./skills/engineering/learn-through-coding/SKILL.md)** — Build engineering judgment through scaffolded questions, predictions, and verification while implementing, debugging, or analyzing code.
@@ -60,6 +61,7 @@ That philosophy matches how I work elsewhere too:
 - **[my-open-work](./skills/engineering/my-open-work/SKILL.md)** — Reconcile open work across projects and agents, recover failures, verify deliveries, and surface human decisions.
 - **[ship](./skills/engineering/ship/SKILL.md)** — Triage one GitHub issue or problem, ship a confirmed fix, and follow its PR through CI and review.
 - **[continuous-review](./skills/engineering/continuous-review/SKILL.md)** — Review one GitHub PR comprehensively, then review new changes as commits arrive.
+- **[repository-review](./skills/engineering/repository-review/SKILL.md)** — Assign one subagent per unreviewed `agent:pending` PR in a fixed batch and follow each through `owner:review`.
 - **[verified-dev](./skills/engineering/verified-dev/SKILL.md)** — Disciplined, verification-driven development with a red-green-refactor loop and visual proof.
 - **[invariant-registry](./skills/engineering/invariant-registry/SKILL.md)** — Explicitly manage evidence-backed project invariants, with risk-ranked review batches and human approval.
 - **[learn-through-coding](./skills/engineering/learn-through-coding/SKILL.md)** — Build engineering judgment through scaffolded questions, predictions, and verification while implementing, debugging, or analyzing code.
