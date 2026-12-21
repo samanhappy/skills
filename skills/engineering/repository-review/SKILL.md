@@ -12,7 +12,7 @@ The main agent only selects, assigns, schedules, coordinates and reports. Only t
 ## Freeze the batch once
 
 1. Resolve the repository and reuse any active batch in this chat on resume. For a new batch, paginate all open PRs with the exact label `agent:pending`. Fetch each PR's URL, number, labels and unfiltered GitHub `reviews.totalCount` (or equivalent complete review history). Require zero records across all authors and states, including bot, COMMENTED, DISMISSED and visible PENDING reviews. Ordinary conversation comments and review requests do not count. Never infer zero from reviewDecision, latest reviews, missing fields or API errors.
-2. Complete the scan before dispatch. Retry incomplete reads, reporting a blocked scan if still incomplete. Deduplicate by repository and number. Apply no extra draft, author, age or bot filters. Record the fixed list in chat before any worker starts. If empty, report and finish without scheduling.
+2. Complete the scan before dispatch. Retry incomplete reads, reporting a blocked scan if still incomplete. Deduplicate by repository and number. Apply no extra draft, author, age or bot filters. Select at most 5 eligible PRs per batch unless the user specifies another positive limit. Take the lowest PR numbers first. Record only the selected PRs as the fixed batch in chat before any worker starts, and report how many eligible PRs were left out. If empty, report and finish without scheduling.
 3. Never rescan for additions, backfill or reapply entry filters during this batch. A new review or loss of the pending label does not eject a member. Only a new user-requested batch can admit more PRs.
 
 ## Coordinate the batch
