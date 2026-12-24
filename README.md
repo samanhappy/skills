@@ -21,6 +21,7 @@ Current skills:
 - **[optimize-prompt](./skills/engineering/optimize-prompt/SKILL.md)** — Diagnose and optimize agent prompts via decision-chain analysis and invariant fixes.
 - **[explain-diff-html](./skills/engineering/explain-diff-html/SKILL.md)** — Create an interactive HTML walkthrough of a code change with diagrams and a quiz. [Source: Geoffrey Litt](https://gist.github.com/geoffreylitt/a29df1b5f9865506e8952488eac3d524).
 - **[clip-subtitle-video](./skills/media/clip-subtitle-video/SKILL.md)** — Clip videos and burn bilingual subtitles into MP4 deliverables.
+- **[editorial-cover](./skills/media/editorial-cover/SKILL.md)** — Create concept-first editorial covers for technical writing in a consistent visual style.
 - **[clean-paper-scan](./skills/documents/clean-paper-scan/SKILL.md)** — Turn phone photos of paper documents into clean printable A4 PDFs: erase handwriting, remove shadows and show-through, straighten curled pages, clear edge grime.
 - **[write-blog](./skills/writing/write-blog/SKILL.md)** — Write deep-analysis technical blog posts in Chinese.
 - **[translate-blog](./skills/writing/translate-blog/SKILL.md)** — Translate English technical blog posts to Chinese with glossary-driven terminology consistency.
@@ -72,6 +73,7 @@ That philosophy matches how I work elsewhere too:
 ### Media
 
 - **[clip-subtitle-video](./skills/media/clip-subtitle-video/SKILL.md)** — Clip videos and burn bilingual subtitles into MP4 deliverables.
+- **[editorial-cover](./skills/media/editorial-cover/SKILL.md)** — Create concept-first editorial covers for technical writing in a consistent visual style.
 
 ### Documents
 

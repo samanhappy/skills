@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editorial Cover"
+  short_description: "Create concept-first technical article cover art"
+  default_prompt: "Use $editorial-cover to create an editorial cover that expresses the article's core idea in the established visual style."
