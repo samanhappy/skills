@@ -24,6 +24,7 @@ Current skills:
 - **[editorial-cover](./skills/media/editorial-cover/SKILL.md)** — Create concept-first editorial covers for technical writing in a consistent visual style.
 - **[clean-paper-scan](./skills/documents/clean-paper-scan/SKILL.md)** — Turn phone photos of paper documents into clean printable A4 PDFs: erase handwriting, remove shadows and show-through, straighten curled pages, clear edge grime.
 - **[write-blog](./skills/writing/write-blog/SKILL.md)** — Write deep-analysis technical blog posts in Chinese.
+- **[review-blog](./skills/writing/review-blog/SKILL.md)** — Review and refine technical blog posts and bilingual editions for accuracy, capability boundaries, narrative flow, and visual alignment.
 - **[translate-blog](./skills/writing/translate-blog/SKILL.md)** — Translate English technical blog posts to Chinese with glossary-driven terminology consistency.
 
 ## Quickstart
@@ -82,6 +83,7 @@ That philosophy matches how I work elsewhere too:
 ### Writing
 
 - **[write-blog](./skills/writing/write-blog/SKILL.md)** — Write deep-analysis blog posts in Chinese.
+- **[review-blog](./skills/writing/review-blog/SKILL.md)** — Review and refine technical blog posts and bilingual editions for accuracy, capability boundaries, narrative flow, and visual alignment.
 - **[translate-blog](./skills/writing/translate-blog/SKILL.md)** — Translate English technical blog posts to Chinese with glossary-driven terminology consistency.
 
 ## License
